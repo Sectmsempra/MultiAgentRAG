@@ -91,6 +91,4 @@ MultiAgentRAG/
 
 3. (Setup steps to be added as we build)
 
-## Development Status
 
-🚧 **In Progress** - Building step by step
